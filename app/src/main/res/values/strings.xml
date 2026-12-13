@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TouchFlow Auto</string>
+    <string name="accessibility_service_description">Layanan untuk menjalankan klik dan swipe otomatis sesuai titik yang diatur.</string>
+</resources>
